@@ -1,19 +1,24 @@
+<img width="720" height="1600" alt="screenshot20261110_183752430 1" src="https://github.com/user-attachments/assets/42d27eb5-dea6-4127-97d2-f310197dd4c2" /> <img width="720" height="1600" alt="screenshot20260930_100924472 1" src="https://github.com/user-attachments/assets/5c642d5e-e469-43b9-95d7-8d224e748884" />
+
+
+
 # Zyaba-Focus
 
 Zyaba-Focus - it's J2ME Emulator-wrapper, which GUI is written in Qt, and paired with FreeJ2ME-plus Java API, just install the ".jar", ".jam", ".jad" or ".kjx" file, and play ::)
 
-## License
+## STATUS
 
-Copyright (C) 2024  JasonWalt Bab@
+Current status: Deep devel... and draft
 
-This program is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License version 3, as published by the
-Free Software Foundation.
+## TO-DO:
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY
-WARRANTY; without even the implied warranties of MERCHANTABILITY, SATISFACTORY
-QUALITY, or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
-for more details.
+Make the UI pretty nice by M3E Google Guides (or rewrite interface in Material You / Design 3 Expressive)
 
-You should have received a copy of the GNU General Public License along with
-this program. If not, see <http://www.gnu.org/licenses/>.
+## RESOURCES:
+
+- Qt 5.14 (QtQuick 2.14)
+- Minimised JDK (armhf, amd64, arm64 - Ubuntu touch, x86_64 - Windows)
+
+
+L'atentament i en xarxa,
+Knyaz'
