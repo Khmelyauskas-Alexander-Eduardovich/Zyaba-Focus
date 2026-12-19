@@ -14,11 +14,27 @@ Current status: Deep devel... and draft
 
 Make the UI pretty nice by M3E Google Guides (or rewrite interface in Material You / Design 3 Expressive)
 
+## IMPORTANT NOTES
+
+**Ubuntu Touch ㊙**
+
+Before running the JAR / KJX / JAD game, make sure, that You've gave permissions to Java executable core (java.so)
+
+if not:
+
+```
+cd /opt/click.ubuntu.com/zyaba-focus.jwb-tutantxamon-n-jwb-bravada/current/jre/
+sudo chmod +x ./java.so
+```
+
 ## RESOURCES:
 
 - Qt 5.14 (QtQuick 2.14)
-- Minimised JDK (armhf, amd64, arm64 - Ubuntu touch, x86_64 - Windows)
+- Minimised JDK (armhf, amd64, arm64 - Ubuntu touch, x86_64 - Windows) <- **I'LL RELEASE THEM SOON**
 
+<img width="4096" height="2048" alt="Xarmbrassadro Wallpaperoa Katalaniera" src="https://github.com/user-attachments/assets/1a898f38-6d5d-480b-bcdd-898ca0a7a65a" />
+
+_Supported by JWB-Bravada / Xarmbrassadora_
 
 L'atentament i en xarxa,
 Knyaz'
